@@ -1,8 +1,9 @@
 # Odnu
 
-**Undo for every agent turn.** Odnu is a runtime for coding agents. It runs Claude
-Code, Codex, Gemini CLI or any other agent in terminals that keep running after you
-leave, and makes every turn an agent takes a diff you can keep or undo.
+**Execution infrastructure for AI coding agents.** One integration to run, observe,
+review, and recover agent executions. Odnu runs Claude Code, Codex, Gemini CLI or any
+other agent in terminals that keep running after you leave, and makes every turn an
+agent takes a diff you can keep or undo.
 
 The name is *undo*, backwards.
 
